@@ -5,9 +5,9 @@ A small macOS menu bar app that shows how much of your Claude plan's usage limit
 - **5h**: the current session (the rolling 5-hour window)
 - **Wk**: the weekly limit (all models)
 
-![Menu bar mockup with sample numbers](docs/menu-bar.png)
+![Claude Usage Meter in a dark macOS menu bar with its dropdown open](docs/preview.png)
 
-*Mockup with sample numbers (2% of the session and 47% of the week left).*
+*The 5h and Wk bars in the menu bar, and the dropdown with session, weekly and Sonnet limits.*
 
 > **Unofficial.** This project is not made by, affiliated with, or endorsed by Anthropic. It reads usage from an Anthropic endpoint that is **not publicly documented**, so it may stop working at any time without notice. Use at your own risk.
 
