@@ -116,6 +116,10 @@ The endpoint details come from these open-source projects, which are also good a
 - [CodexBar](https://github.com/steipete/CodexBar): mature macOS menu bar app covering many providers, including Claude's session and weekly limits
 - [claude-meter](https://github.com/aki77/claude-meter): Claude-only, Python, uses the same endpoint
 
+## Contributing
+
+Pull requests and issues are welcome. I review them when I have time, so it may take a while, and I may not merge every one.
+
 ## License
 
 [MIT](LICENSE)
