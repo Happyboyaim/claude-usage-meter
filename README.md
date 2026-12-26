@@ -9,8 +9,6 @@ A small macOS menu bar app that shows how much of your Claude plan's usage limit
 
 *The 5h and Wk bars in the menu bar, and the dropdown with session, weekly and Sonnet limits.*
 
-> **Unofficial.** This project is not made by, affiliated with, or endorsed by Anthropic. It reads usage from an Anthropic endpoint that is **not publicly documented**, so it may stop working at any time without notice. Use at your own risk.
-
 ## What it shows
 
 In the menu bar: two small stacked bars, each tagged and followed by the percent left. **5h** sits on top and **Wk** underneath. Each bar fills with the share you still have. You can switch the tags to `S` / `W` or hide them under ⋯ > Menu Bar Labels. The icon is a template image, so it matches light, dark and tinted menu bars, and it dims when the reading isn't fresh.
